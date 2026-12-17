@@ -1,2 +1,2 @@
 [console_scripts]
-lpimagesdownloader = LpImagesDownloader.lid:download_images
+lpimagesdownloader = LpImagesDownloader.lid:main_cli

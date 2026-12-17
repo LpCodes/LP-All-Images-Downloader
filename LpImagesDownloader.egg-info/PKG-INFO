@@ -1,25 +1,33 @@
-Metadata-Version: 2.1
+Metadata-Version: 2.4
 Name: LpImagesDownloader
-Version: 1.1.0
-Summary: A powerful Python package to automate image downloading from any webpage with robust error handling and detailed logging.
+Version: 1.2.0
+Summary: A modern Python package to automate image downloading from any webpage with Selenium and requests.
 Home-page: https://github.com/LpCodes/LP-All-Images-Downloader
 Author: Lpcodes
 Author-email: lovelesh_p@zohomail.in
 Classifier: Development Status :: 5 - Production/Stable
 Classifier: Programming Language :: Python :: 3
-Classifier: Programming Language :: Python :: 3.7
 Classifier: Programming Language :: Python :: 3.8
 Classifier: Programming Language :: Python :: 3.9
 Classifier: Programming Language :: Python :: 3.10
 Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
 Classifier: License :: OSI Approved :: MIT License
 Classifier: Operating System :: OS Independent
-Requires-Python: >=3.7
+Requires-Python: >=3.8
 Description-Content-Type: text/markdown
-Requires-Dist: requests<3.0.0,>=2.28.2
-Requires-Dist: selenium<5.0.0,>=4.8.2
-Requires-Dist: validators<0.21.0,>=0.20.0
-Requires-Dist: webdriver_manager<4.0.0,>=3.8.5
+Requires-Dist: requests>=2.28.0
+Requires-Dist: selenium>=4.10.0
+Requires-Dist: validators>=0.20.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
 
 ![PyPI](https://img.shields.io/pypi/v/lpimagesdownloader)
 [![Downloads](https://static.pepy.tech/personalized-badge/lpimagesdownloader?period=total&units=international_system&left_color=black&right_color=brightgreen&left_text=Downloads)](https://pepy.tech/project/lpimagesdownloader)
